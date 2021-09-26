@@ -1,8 +1,8 @@
 <html>
    <head>
-      <title>Welcome to my ECE 3400 Lab Wiki Page!</title>
+      <h1>Welcome to my ECE 3400 Lab Wiki Page!</h1>
    </head>
-   <body style="background-color:grey;">
+   <body style="background-color: #d5c5ef;">
       <p>I am a junior at Cornell studying ECE!</p>
    </body>
 </html>
