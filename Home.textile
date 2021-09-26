@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html>
    <head>
       <title>Welcome to my ECE 3400 Lab Wiki Page!</title>
