@@ -1,8 +1,0 @@
-<html>
-   <head>
-      <h1>Welcome to my ECE 3400 Lab Wiki Page!</h1>
-   </head>
-   <body style="background-color: #D5C5EF;">
-      <p>I am a junior at Cornell studying ECE!</p>
-   </body>
-</html>
