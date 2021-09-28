@@ -7,3 +7,5 @@ Some problems we faced were mostly assembly and parts related. Our caster ball o
 
 Below is a video of the robot running through the maze and turning around at the end:
 [Lab 1 Final Video](https://youtu.be/hTH1iRYtUkw)
+
+[[https://github.com/egarner6/ECE3400FA21Project/blob/main/IMG_0902.PNG]]
