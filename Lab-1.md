@@ -9,3 +9,6 @@ Below is a video of the robot running through the maze and turning around at the
 [Lab 1 Final Video](https://youtu.be/hTH1iRYtUkw)
 
 [[https://github.com/egarner6/ECE3400FA21Project/blob/main/IMG_0902.PNG]]
+[[https://github.com/egarner6/ECE3400FA21Project/blob/main/IMG_0903.PNG]]
+[[https://github.com/egarner6/ECE3400FA21Project/blob/main/IMG_0905.PNG]]
+[[]]
