@@ -16,3 +16,6 @@ Below is a video of the robot running through the maze and turning around at the
 
 ## The robot in position 3:
 [[https://github.com/egarner6/ECE3400FA21Project/blob/main/IMG_0905.PNG]]
+
+## The Serial Monitor:
+[[https://github.com/egarner6/ECE3400FA21Project/blob/main/Serial%20Lab%201%20emg229%20spd75.jpg]]
