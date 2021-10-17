@@ -1,6 +1,5 @@
 ## Welcome to my ECE 3400 Lab 2!
 
-
 For this lab, my partner and I worked with infrared detection to enhance our robot. Infrared light has a longer wavelength than visible light and is therefore invisible to the human eye. This was important for future labs because the robot will need to navigate a maze with treasures around the maze with varied frequencies that it must detect.
 
 The robot will be equipped with three phototransistors which are small sensors that increase their measured voltage as the amount of light hitting it increases. From there, the Arduino can relay information and the amount of light can be measured.
