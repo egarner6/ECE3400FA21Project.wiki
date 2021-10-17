@@ -11,7 +11,7 @@ _Below is a picture of our oscilloscope's trace measurement of a 1kHz signal mea
 
 
 _Our Serial Monitor display is as below, measuring the frequency when the Signal Generator was set to 1kHz:_
-![](https://github.com/egarner6/ECE3400FA21Project/blob/main/JPEG%20image%203.jpeg)
+![](https://github.com/egarner6/ECE3400FA21Project/blob/main/JPEG%20image%20Serial%20Monitor.jpeg)
 
 For the second part of the lab, we breadboarded a seven-segment display and started to make the base station for our robot. The goal of this part of this lab was to display 2468 on the four digit seven-segment display. Breadboarding was tedious as we utilized a seven segment display, a shift register, transistors, resistors, and the Arduino Nano Every.
 
