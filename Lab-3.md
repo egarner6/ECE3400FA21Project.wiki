@@ -1,3 +1,3 @@
 ## Welcome to my ECE 3400 Lab 3!
 
-This lab is coming soon.
+For this lab, we simulated circuits in LTspice, used Arduino to read data from a microphone, and coded in MATLAB to find an Hhat function for a variety of frequencies. An Hhat function is the ratio between the output signal's spectrum and the input signal's spectrum. Our circuit for this lab included a microphone, capacitors, resistors, and a filter built from capacitors and resisters. This allowed us to look at filtered and unfiltered data. Additionally, we learned about FFT in Arduino, which is Fourier analysis with the help of an Arduino library.
