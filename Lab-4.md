@@ -1,4 +1,4 @@
-## Welcome to my ECE 3400 Lab 4!
+# Welcome to my ECE 3400 Lab 4!
 
 ### _The final lab for this course!_
 
