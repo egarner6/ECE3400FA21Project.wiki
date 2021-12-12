@@ -5,9 +5,6 @@
 > The motivation for this lab was to combine all parts of labs 1 through 3 to have a robot drive through an unknown maze and detect two LED "treasures" frequencies to report back to a base station with a four digit seven segment display.
 
 
-***
-
-
 ### On our robot, we had the following hardware:
 * 2 servos
 * 3 ultrasonics sensors
