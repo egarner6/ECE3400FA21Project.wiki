@@ -12,7 +12,8 @@
 * 1 microphone
 * 1 RF transmitter
 
-[[https://github.com/egarner6/ECE3400FA21Project/blob/main/IMG_2765.jpg]]
+![](https://github.com/egarner6/ECE3400FA21Project/blob/main/IMG_2765.png)
+
 
 ### On our robot, we had the following software:
 * Motion (PID, DFS)
